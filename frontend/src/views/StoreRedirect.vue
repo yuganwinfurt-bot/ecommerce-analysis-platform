@@ -1,0 +1,1 @@
+<script setup>import {onMounted} from 'vue';import {useRoute} from 'vue-router';import {redirectBuyerPage} from '@/utils/customerStore';const route=useRoute();onMounted(()=>redirectBuyerPage(route))</script><template><span></span></template>
